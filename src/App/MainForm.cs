@@ -28,7 +28,7 @@ namespace SchedulerSim.App
 
         public MainForm()
         {
-            Text = "Orchid Lab - CPU Scheduling Simulator v5";
+            Text = "Forest Lab - CPU Scheduling Simulator v5";
             Width = 900;
             Height = 760;
             StartPosition = FormStartPosition.CenterScreen;
@@ -112,7 +112,7 @@ namespace SchedulerSim.App
             summaryLabel.Font = new System.Drawing.Font("Segoe UI", 11, System.Drawing.FontStyle.Bold);
 
             Label titleLabel = new Label();
-            titleLabel.Text = "Orchid Lab";
+            titleLabel.Text = "Forest Lab";
             titleLabel.Font = Theme.Title;
             titleLabel.ForeColor = Theme.Accent;
             titleLabel.TextAlign = ContentAlignment.MiddleRight;
@@ -140,7 +140,7 @@ namespace SchedulerSim.App
                 if (c is Button) StyleButton((Button)c, Theme.Button);
             }
             StyleButton(runButton, Theme.Accent);
-            runButton.ForeColor = Color.White;
+            runButton.ForeColor = Theme.Panel;
             runButton.Font = Theme.Bold;
 
             algorithmBox.FlatStyle = FlatStyle.Flat;
@@ -183,7 +183,7 @@ namespace SchedulerSim.App
             g.DefaultCellStyle.BackColor = Theme.Panel;
             g.DefaultCellStyle.ForeColor = Theme.Text;
             g.DefaultCellStyle.SelectionBackColor = Theme.Accent;
-            g.DefaultCellStyle.SelectionForeColor = Color.White;
+            g.DefaultCellStyle.SelectionForeColor = Theme.Panel;
             g.AlternatingRowsDefaultCellStyle.BackColor = Theme.PanelAlt;
         }
 

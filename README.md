@@ -1,4 +1,4 @@
-# Orchid Lab - CPU Scheduling Simulator v5
+# Forest Lab - CPU Scheduling Simulator v5
 
 A small Windows desktop application (C#, WinForms) that simulates CPU scheduling algorithms.
 You choose an algorithm, enter the processes, and the program shows the **Gantt chart**, the
@@ -7,8 +7,8 @@ You choose an algorithm, enter the processes, and the program shows the **Gantt 
 This is a **fifth, separate project** next to [v1](https://github.com/ahmed-el5hatib/os-cpu-scheduling-simulator),
 [v2](https://github.com/ahmed-el5hatib/os-cpu-scheduling-simulator-v2) and
 [v3](https://github.com/ahmed-el5hatib/os-cpu-scheduling-simulator-v3):
-it implements a different set of four algorithms and has a soft, cool **"Orchid" theme**
-(pale lavender background, white panels, violet accents). The code is written to be **simple and easy to read**:
+it implements a different set of four algorithms and has a dark green **"Forest" theme**
+(deep pine-green background, darker panels, bright emerald accents). The code is written to be **simple and easy to read**:
 plain C#, one small class per algorithm, comments on every step.
 
 ## Algorithms in this version
@@ -49,7 +49,7 @@ For Round Robin: processes that arrive during a time slice enter the queue befor
 - Waiting Time (WT) = TAT - Burst Time (BT)
 - Average TAT / WT = sum / number of processes
 - CPU Utilization = busy time / total time x 100, where total time runs from the first arrival to the last completion.
-  Gaps where no process has arrived yet appear as lilac-grey **Idle** blocks in the Gantt chart.
+  Gaps where no process has arrived yet appear as dark green-grey **Idle** blocks in the Gantt chart.
 
 ## Project structure
 
@@ -68,7 +68,7 @@ src/Core/   The scheduling logic. No user interface code here.
 src/App/    The WinForms window
   MainForm.cs                 Controls and events
   GanttPanel.cs               Draws the Gantt chart
-  Theme.cs                    All colors and fonts of the Orchid theme
+  Theme.cs                    All colors and fonts of the Forest theme
 tests/      Unit tests (xUnit) with hand-calculated examples (16 tests)
 ```
 

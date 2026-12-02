@@ -44,7 +44,7 @@ namespace SchedulerSim.App
                 Rectangle box = new Rectangle(x, BoxTop, width, BoxHeight);
 
                 // Idle time is gray, every process gets its own color.
-                Color color = s.Pid == "Idle" ? Color.FromArgb(205, 200, 224) : ColorFor(s.Pid);
+                Color color = s.Pid == "Idle" ? Color.FromArgb(52, 80, 69) : ColorFor(s.Pid);
                 using (Brush brush = new SolidBrush(color))
                     g.FillRectangle(brush, box);
                 using (Pen border = new Pen(Theme.Background, 2))
@@ -76,9 +76,9 @@ namespace SchedulerSim.App
         private static Color ColorFor(string pid)
         {
             Color[] palette = {
-                Color.FromArgb(179, 157, 235), Color.FromArgb(128, 203, 196), Color.FromArgb(244, 143, 177),
-                Color.FromArgb(144, 202, 249), Color.FromArgb(197, 225, 165), Color.FromArgb(206, 147, 216),
-                Color.FromArgb(159, 168, 218), Color.FromArgb(129, 212, 250)
+                Color.FromArgb(52, 211, 153), Color.FromArgb(250, 204, 21), Color.FromArgb(94, 234, 212),
+                Color.FromArgb(163, 230, 53), Color.FromArgb(251, 146, 60), Color.FromArgb(125, 211, 252),
+                Color.FromArgb(253, 164, 175), Color.FromArgb(190, 242, 100)
             };
             int hash = 0;
             foreach (char c in pid) hash += c;
